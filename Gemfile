@@ -1,5 +1,7 @@
 source "https://rubygems.org"
 
+ruby "3.4.2"
+
 gem "geocoder"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
